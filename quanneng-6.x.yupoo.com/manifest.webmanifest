@@ -1,0 +1,30 @@
+{
+  "name": "quanneng-6 |  Yupoo",
+  "short_name": "quanneng-6 |  Yupoo",
+  "start_url": "/albums?utm_source=web_app_manifest",
+  "display": "standalone",
+  "background_color": "#fff",
+  "theme_color": "#49bc85",
+  "description": "quanneng-6",
+  "icons": [{
+    "src": "/public/icons/logo1@96.png",
+    "sizes": "96x96",
+    "type": "image/png"
+  }, {
+    "src": "/public/icons/logo@192.png",
+    "sizes": "192x192",
+    "type": "image/png"
+  }, {
+    "src": "/public/icons/logo1@270.png",
+    "sizes": "270x270",
+    "type": "image/png"
+  }, {
+    "src": "/public/icons/logo1@558.png",
+    "sizes": "558x558",
+    "type": "image/png"
+  }, {
+    "src": "/public/icons/logo@300.svg",
+    "sizes": "300x300",
+    "type": "image/svg+xml"
+  }]
+}

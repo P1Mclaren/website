@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+    <ShortName>quanneng-6 | Yupoo</ShortName>
+    <Description>quanneng-6</Description>
+    <Image width="16" height="16" type="image/x-icon">http://quanneng-6.x.yupoo.com/public/favicon.ico</Image>
+    <Url type="text/html" method="get" template="http://quanneng-6.x.yupoo.com/search/image?q={searchTerms}&amp;uid=1&amp;utm_source=opensearch&amp;utm_medium=search_bar"/>
+    <OutputEncoding>UTF-8</OutputEncoding>
+    <InputEncoding>UTF-8</InputEncoding>
+</OpenSearchDescription>
